@@ -1,0 +1,5 @@
+glasses
+hair_on_forehead
+partially_cropped
+not_frontal
+uncertain

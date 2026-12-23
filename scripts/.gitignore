@@ -1,0 +1,24 @@
+# Raw & working biometric data (faces, masks, manifests with original filenames)
+data/
+*.tif
+*.tiff
+*.npy
+*.npz
+*.zip
+
+# Local biometric walkthroughs & screenshots
+figures/fig_data_duplicates*
+figures/fig_annotation_polygons*
+figures/fig_blurry_example*
+visual_check*.png
+means_preview*.png
+
+# Generated HTML/PDF (submit PDF directly if it includes face screenshots)
+REPORT.pdf
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

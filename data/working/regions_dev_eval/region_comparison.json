@@ -1,0 +1,210 @@
+{
+  "geometry": {
+    "old_zones": {
+      "max_overlap_px": 2633,
+      "median_overlap_frac": 0.33584054488629994,
+      "empty_samples": 0,
+      "min_pixels": {
+        "forehead": 1305,
+        "eyes": 1764,
+        "nose": 1562,
+        "cheeks": 1583
+      }
+    },
+    "anat_4_classic": {
+      "max_overlap_px": 0,
+      "median_overlap_frac": 0.0,
+      "empty_samples": 0,
+      "min_pixels": {
+        "forehead": 1551,
+        "eyes": 612,
+        "nose": 561,
+        "cheeks": 1197
+      }
+    },
+    "anat_5": {
+      "max_overlap_px": 0,
+      "median_overlap_frac": 0.0,
+      "empty_samples": 0,
+      "min_pixels": {
+        "forehead": 1551,
+        "eyes": 612,
+        "nose": 561,
+        "cheeks": 1317,
+        "mouth": 725
+      }
+    },
+    "anat_6_jaw": {
+      "max_overlap_px": 0,
+      "median_overlap_frac": 0.0,
+      "empty_samples": 0,
+      "min_pixels": {
+        "forehead": 1494,
+        "eyes": 612,
+        "nose": 595,
+        "cheeks": 1026,
+        "mouth": 575,
+        "chin_jaw": 642
+      }
+    },
+    "kmeans_int5": {
+      "max_overlap_px": 0,
+      "median_overlap_frac": 0.0,
+      "empty_samples": 0,
+      "min_pixels": {
+        "c0_coldest": 331,
+        "c1_cool": 533,
+        "c2_mid": 970,
+        "c3_warm": 1843,
+        "c4_hottest": 771
+      }
+    }
+  },
+  "dev_alignment": {
+    "old_zones": {
+      "union_vs_gt_face": {
+        "iou_med": 0.6959852466363714,
+        "prec_med": 0.8652736270348702,
+        "rec_med": 0.7717156108414338
+      },
+      "median_components_per_region": 1.0,
+      "mean_components_per_region": 1.25,
+      "parts": {
+        "eyes": {
+          "iou_med": 0.13585011153081658,
+          "prec_med": 0.13918519607598306,
+          "rec_med": 0.7888929125183614,
+          "rec_min": 0.03103448275862069
+        },
+        "nose": {
+          "iou_med": 0.23631776122986703,
+          "prec_med": 0.23944805194805197,
+          "rec_med": 0.9832989122951948,
+          "rec_min": 0.5118483412322274
+        },
+        "mouth": {
+          "iou_med": 0.006855439128744411,
+          "prec_med": 0.0075574814068537916,
+          "rec_med": 0.059085355210333396,
+          "rec_min": 0.0
+        }
+      }
+    },
+    "anat_4_classic": {
+      "union_vs_gt_face": {
+        "iou_med": 0.6990897456630382,
+        "prec_med": 0.9650596470472247,
+        "rec_med": 0.7114997429499936
+      },
+      "median_components_per_region": 1.5,
+      "mean_components_per_region": 1.5,
+      "parts": {
+        "eyes": {
+          "iou_med": 0.37379706271729585,
+          "prec_med": 0.3995215311004785,
+          "rec_med": 0.8957111767233612,
+          "rec_min": 0.34243697478991597
+        },
+        "nose": {
+          "iou_med": 0.47322613714475337,
+          "prec_med": 0.5284640171858217,
+          "rec_med": 0.8330937320299022,
+          "rec_min": 0.5318761384335154
+        },
+        "mouth": {
+          "iou_med": 0.02353707171184426,
+          "prec_med": 0.0265908867720711,
+          "rec_med": 0.1566339636656247,
+          "rec_min": 0.0
+        }
+      }
+    },
+    "anat_5": {
+      "union_vs_gt_face": {
+        "iou_med": 0.8307993269679093,
+        "prec_med": 0.9579748087159887,
+        "rec_med": 0.8541300207992475
+      },
+      "median_components_per_region": 1.0,
+      "mean_components_per_region": 1.4,
+      "parts": {
+        "eyes": {
+          "iou_med": 0.37379706271729585,
+          "prec_med": 0.3995215311004785,
+          "rec_med": 0.8957111767233612,
+          "rec_min": 0.34243697478991597
+        },
+        "nose": {
+          "iou_med": 0.47322613714475337,
+          "prec_med": 0.5284640171858217,
+          "rec_med": 0.8330937320299022,
+          "rec_min": 0.5318761384335154
+        },
+        "mouth": {
+          "iou_med": 0.3172507316402292,
+          "prec_med": 0.32327327327327327,
+          "rec_med": 0.9722880434441015,
+          "rec_min": 0.41450777202072536
+        }
+      }
+    },
+    "anat_6_jaw": {
+      "union_vs_gt_face": {
+        "iou_med": 0.8468420379299544,
+        "prec_med": 0.9458382171716988,
+        "rec_med": 0.8838984308493555
+      },
+      "median_components_per_region": 1.0,
+      "mean_components_per_region": 1.3333333333333333,
+      "parts": {
+        "eyes": {
+          "iou_med": 0.3618861846285706,
+          "prec_med": 0.3985615079365079,
+          "rec_med": 0.8519553990481772,
+          "rec_min": 0.25210084033613445
+        },
+        "nose": {
+          "iou_med": 0.4543020431596283,
+          "prec_med": 0.4796403546403546,
+          "rec_med": 0.863170033761216,
+          "rec_min": 0.5646630236794171
+        },
+        "mouth": {
+          "iou_med": 0.3534627049747675,
+          "prec_med": 0.37525939732836283,
+          "rec_med": 0.912779477165066,
+          "rec_min": 0.41450777202072536
+        }
+      }
+    },
+    "kmeans_int5": {
+      "union_vs_gt_face": {
+        "iou_med": 0.8156576656350375,
+        "prec_med": 0.8190944759935859,
+        "rec_med": 0.9960653018111235
+      },
+      "median_components_per_region": 43.0,
+      "mean_components_per_region": 46.361111111111114,
+      "parts": {
+        "eyes": {
+          "iou_med": 0.08098673724954462,
+          "prec_med": 0.09318479307818328,
+          "rec_med": 0.4170291794940436,
+          "rec_min": 0.19957983193277312
+        },
+        "nose": {
+          "iou_med": 0.1133734963276177,
+          "prec_med": 0.12705767651888342,
+          "rec_med": 0.4914992119779354,
+          "rec_min": 0.2075098814229249
+        },
+        "mouth": {
+          "iou_med": 0.08639662764653247,
+          "prec_med": 0.09269416792618833,
+          "rec_med": 0.585978285978286,
+          "rec_min": 0.26948775055679286
+        }
+      }
+    }
+  }
+}

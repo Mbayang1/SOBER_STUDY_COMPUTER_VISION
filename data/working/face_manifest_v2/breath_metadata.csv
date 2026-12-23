@@ -1,0 +1,16 @@
+participant,sequence,suffix_raw,note
+S01,2,033,filename suffix; meaning/units unverified; metadata only
+S01,3,032,filename suffix; meaning/units unverified; metadata only
+S02,2,032,filename suffix; meaning/units unverified; metadata only
+S03,2,022,filename suffix; meaning/units unverified; metadata only
+S04,2,049,filename suffix; meaning/units unverified; metadata only
+S05,2,089,filename suffix; meaning/units unverified; metadata only
+S06,2,057,filename suffix; meaning/units unverified; metadata only
+S07,2,022,filename suffix; meaning/units unverified; metadata only
+S07,3,020,filename suffix; meaning/units unverified; metadata only
+S08,2,037,filename suffix; meaning/units unverified; metadata only
+S08,3,028,filename suffix; meaning/units unverified; metadata only
+S09,2,035,filename suffix; meaning/units unverified; metadata only
+S09,3,029,filename suffix; meaning/units unverified; metadata only
+S10,2,060,filename suffix; meaning/units unverified; metadata only
+S10,3,055,filename suffix; meaning/units unverified; metadata only
